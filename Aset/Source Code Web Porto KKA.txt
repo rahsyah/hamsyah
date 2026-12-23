@@ -356,7 +356,7 @@
       </div>
 
       <div class="hero-text">
-        <p class="eyebrow">// Project Web Build · Koding dan Kecerdasan Artifisial</p>
+        <p class="eyebrow">// Project Web Build (KKA) · Non Scholae Sed Vitae Discimus</p>
 
         <!-- >>> GANTI DI SINI: nama kamu ------------------------------------------------------------------------------>
         <h1>NAMA PANJANG AKU<span class="cursor"></span></h1>
